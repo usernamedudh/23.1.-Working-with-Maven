@@ -1,6 +1,4 @@
- 📦 Maven Java Project Template
 
-![Java CI](https://img.shields.io/github/workflow/status/usernamedudh/23.1.-Working-with-Maven/Java%20CI?logo=github\&label=Build)
 
 ## 🧠 Description
 
